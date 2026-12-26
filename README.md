@@ -1,2 +1,2 @@
 # Nine Sols Bundles
-Mobile bundles required for the game setup.
+Mobile bundles required for the game.
